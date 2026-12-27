@@ -7,7 +7,7 @@ text-align: center;
 }
 /* Inline Example */
 header span {
-display: inline;
+display: inline; 
 color: red;
 }
 /* Inline-block Navigation */
