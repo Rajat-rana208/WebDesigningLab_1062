@@ -7,7 +7,7 @@ body { background: #f7f8fb; color: #111; padding: 20px; }
 .site-header {
 display: block; /* block */
 background: #222;
-color: #fff;
+color: #fff; 
 padding: 12px;
 text-align: center; 
 margin-bottom: 18px; /* margin */
