@@ -1,66 +1,68 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shopping Cart | QuickBite</title>
+    <title>My Cart | QuickBite</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <nav class="navbar">
-        <h1 class="logo">QuickBite</h1>
-
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="cart.html">Cart</a></li>
-            <li><a href="login.html">Login</a></li>
-        </ul>
+<header class="navbar">
+    <a href="index.html" class="logo">Quick<span>Bite</span><b>.</b></a>
+    <form class="search-bar" action="menu.html" method="get">
+        <span class="search-icon">⌕</span>
+        <input type="search" name="food" placeholder="Search for pizza, burgers, desserts..." aria-label="Search food">
+        <button type="submit">Search</button>
+    </form>
+    <nav>
+        <a href="index.html">Home</a><a href="menu.html">Menu</a>
+        <a href="about.html">About</a><a href="contact.html">Contact</a>
+        <a class="active nav-cart" href="cart.html">Cart <span>0</span></a>
     </nav>
 </header>
 
-<section class="page-heading">
-    <h2>Your Food Cart</h2>
-    <p>Review your selected food items.</p>
-</section>
+<main class="page-main">
+    <section class="page-heading">
+        <span class="eyebrow">ALMOST TIME TO EAT</span>
+        <h1>Your <span>Cart</span></h1>
+        <p>Review the items in your sample order.</p>
+    </section>
 
-<section class="cart-container">
+    <section class="cart-container">
+        <div class="cart-list">
+            <div class="cart-list-heading"><h2>Cart items</h2><a href="menu.html" class="text-link">← Continue shopping</a></div>
 
-    <div class="cart-item">
-        <div class="cart-emoji">🍕</div>
-        <div>
-            <h3>Cheese Pizza</h3>
-            <p>Quantity: 1</p>
-            <h3>₹249</h3>
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=300&q=85" alt="Margherita pizza">
+                <div class="cart-item-info"><h3>Margherita Pizza</h3><p>Classic cheese and tomato</p><span>Quantity: 1</span></div>
+                <strong>₹249</strong>
+            </div>
+
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=300&q=85" alt="Classic burger">
+                <div class="cart-item-info"><h3>Classic Burger</h3><p>Fresh lettuce and crispy patty</p><span>Quantity: 1</span></div>
+                <strong>₹179</strong>
+            </div>
         </div>
-    </div>
 
-    <div class="cart-item">
-        <div class="cart-emoji">🍔</div>
-        <div>
-            <h3>Classic Burger</h3>
-            <p>Quantity: 1</p>
-            <h3>₹149</h3>
-        </div>
-    </div>
+        <aside class="cart-summary">
+            <h2>Order summary</h2>
+            <div class="summary-line"><span>Subtotal</span><strong>₹428</strong></div>
+            <div class="summary-line"><span>Delivery charge</span><strong>₹30</strong></div>
+            <div class="summary-line"><span>Taxes</span><strong>₹22</strong></div>
+            <div class="summary-total"><span>Total</span><strong>₹480</strong></div>
+            <a href="contact.html" class="btn btn-primary checkout-btn">Proceed to checkout →</a>
+            <p class="cart-note">This is a sample cart for the website demonstration. No payment will be taken.</p>
+        </aside>
+    </section>
+</main>
 
-    <div class="cart-total">
-        <h2>Order Summary</h2>
-        <p>Cheese Pizza: ₹249</p>
-        <p>Classic Burger: ₹149</p>
-        <hr>
-        <h3>Total: ₹398</h3>
-        <a href="login.html" class="btn">Proceed to Checkout</a>
-    </div>
-
-</section>
-
-<footer>
-    <p>© 2027 QuickBite. All Rights Reserved.</p>
+<footer class="footer">
+    <a href="index.html" class="logo">Quick<span>Bite</span><b>.</b></a>
+    <p>Good food, great mood. © 2027 QuickBite.</p>
+    <div><a href="menu.html">Menu</a><a href="contact.html">Contact</a></div>
 </footer>
 
 </body>
